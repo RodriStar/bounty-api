@@ -1,0 +1,559 @@
+{
+  "info": {
+    "_postman_id": "16155148-30ad-45b8-86ae-6d743d9400ef",
+    "name": "Bounty-API-RM",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51796262",
+    "_collection_link": "https://go.postman.co/collection/51796262-16155148-30ad-45b8-86ae-6d743d9400ef?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Pirates",
+      "item": [
+        {
+          "name": "GET Listar piratas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/pirates/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "pirates",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Buscar pirata por ID",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/pirates/69c88e09f9437986627a828e",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "pirates",
+                "69c88e09f9437986627a828e"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Crear pirata",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Rodheric Law\",\r\n  \"tripulacion\": \"Heart Pirates\",\r\n  \"tieneFrutaDelDiablo\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/pirates",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "pirates"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH Actualizar pirata",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Rodheric Lion\",\r\n  \"tripulacion\": \"Heart Pirates\",\r\n  \"tieneFrutaDelDiablo\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/pirates/69c963edce534f910060aedc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "pirates",
+                "69c963edce534f910060aedc"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Eliminar pirata",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/pirates/69c963edce534f910060aedc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "pirates",
+                "69c963edce534f910060aedc"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Bounties",
+      "item": [
+        {
+          "name": "GET Listar recompensas",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Rodheric Law\",\r\n  \"tripulacion\": \"Heart Pirates\",\r\n  \"tieneFrutaDelDiablo\": true\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/bounties",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "bounties"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Recompensas activas",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/bounties/active",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "bounties",
+                "active"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Buscar recompensa por ID",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "POST Crear recompensa",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"cantidadBellys\": 4500000000,\r\n  \"estado\": \"Wanted\",\r\n  \"pirata\": \"69c968dece534f910060aee6\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/bounties",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "bounties"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH Actualizar recompensa",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"cantidadBellys\": 7200000000\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/bounties/69c96983ce534f910060aee8",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "bounties",
+                "69c96983ce534f910060aee8"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Eliminar recompensa",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxOTU4NDcsImV4cCI6MTc3MzI4MjI0N30.Pb8xtpKxaTQqHd2WjyMI-GoR2ZTuHj8QnTY9A8smnlA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWY3ODA4YTY4ZWE4OTZmZWU2OTJkOSIsInVzZXJuYW1lIjoiUm9kcmlnbyIsImVtYWlsIjoicm9kcmlAZW1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzMxMDgxODksImV4cCI6MTc3MzE5NDU4OX0.sQrwRUrb2ObPsh0S7moz8TeNiuqchWwvFEmTokeRRlk",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/bounties/69c96983ce534f910060aee8",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "bounties",
+                "69c96983ce534f910060aee8"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
